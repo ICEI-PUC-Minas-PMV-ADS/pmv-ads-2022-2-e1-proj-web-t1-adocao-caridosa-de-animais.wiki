@@ -1,4 +1,4 @@
-# Design de interfaceshttps://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2022-2-e1-proj-web-t1-adocao-caridosa-de-animais/wiki/_new
+# Convenções.Design de interfaces
 
 Estamos utilizando um UI Kit do Bootstrap para facilitar o design e a implementação, favor se atentar a usar os componentes disponíveis e mostrados como exemplo.
 
