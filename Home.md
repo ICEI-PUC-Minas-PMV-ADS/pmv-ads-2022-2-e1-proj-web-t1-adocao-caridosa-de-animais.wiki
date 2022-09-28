@@ -2,5 +2,7 @@
 
 Para navegar, utilize a side bar
 
+* [Projeto](https://github.com/orgs/ICEI-PUC-Minas-PMV-ADS/projects/146)
+
 ### Sobre Meta-Wiki's
 Esse projeto é uma Meta-Wiki e não uma Wiki ordinária pois a documentação do projeto já esta versionada junto do código fonte, portanto a Wiki acaba servindo para descrever a metalinguagem no projeto, como convenções utilizadas para escrever a documentação e o código, explicações de regra de negocio e outras estruturas.
